@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+data/high_score.json
+debug_fallback.log
+cursor_debug.log
